@@ -1,0 +1,30 @@
+# Release archives are published separately
+*.zip
+dist/
+
+# Output of the probe and of the offline test
+Test_C/**/*.json
+Test_C/**/*.tmp
+raid-*.json
+records.json
+history.json
+!tools/fixtures/*.json
+*.log
+
+__pycache__/
+*.bak*
+
+# Never commit SSH keys or credentials
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*deploy*key*
+*.pem
+*.key
+.ssh/
+.env
+
+luac.out
+
+# Weapon photos saved by the game (0.37.6)
+photo-*.png
