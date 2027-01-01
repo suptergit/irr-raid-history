@@ -1,0 +1,2044 @@
+{
+  "events": [
+    {
+      "clock": 1797524505,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 85.08,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 70.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 153.037,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269320",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524507,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.61,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 44.6,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 154.915,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267815",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524507,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.42,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 43.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 155.336,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267815",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524507,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.42,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 43.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 155.336,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267815",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524510,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_r",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 71.99,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 51.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 157.598,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267631",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524510,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.01,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 49.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 158.028,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267631",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524510,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.01,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 49.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 158.028,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267631",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524514,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.01,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 66.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 161.767,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269320",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524514,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.01,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 66.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 161.767,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269320",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524518,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_r",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.02,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 44.6,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 165.867,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268796",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524522,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.08,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 42.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 170.142,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268796",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524522,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.08,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 42.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 170.142,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268796",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524524,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.38,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 51.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 171.794,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268880",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524525,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "neck_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 251.95,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 51.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 172.745,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268880",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524525,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "neck_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 251.95,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 51.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 172.745,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268880",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524537,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "RightArm",
+        "bone": "hand_r",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.62,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 34.5,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 185.433,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267719",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524538,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 34.8,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 185.458,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267719",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524538,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 34.8,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 185.458,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267719",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524645,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "spine_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.03,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 33.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 292.736,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147270007",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524647,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.03,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 31.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 294.582,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147270007",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524647,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.03,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 31.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 294.582,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147270007",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524847,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_r",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 47.36,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 186.5,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 495.329,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147270351",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524850,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 47.55,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 186.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 498.09,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147270351",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524877,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 51.34,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 176.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 524.873,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147270351",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524877,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 51.34,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 176.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 524.873,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147270351",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524918,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.33,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 54.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 566.205,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273489",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524930,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "upperarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 35.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 578.283,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273728",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524931,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 34.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 579.129,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273728",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524931,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 34.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 579.129,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273728",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524936,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.03,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 35.8,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 584.047,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273489",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524936,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.03,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 35.8,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 584.047,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273489",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524943,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_r",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 71.94,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 54.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 590.649,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273617",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524978,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_AK-74M_C_2147273595",
+        "damage": 0.97,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 55.2,
+        "instigator": "BP_IRR_AI_BaseCharacter_IGC_C_2147273617",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+        "instigatorIsLocal": false,
+        "time": 626.462,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_PlayerCharacter_C_2147275147",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 1797524981,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.6,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 50.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 629.118,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273617",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797524981,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.6,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 50.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 629.118,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273617",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525117,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 251.87,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 53.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 765.055,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268525",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525117,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 251.87,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 53.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 765.055,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147268525",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525232,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 28.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 879.962,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147275306",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525237,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.09,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 27.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 884.63,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147275306",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525237,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.09,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 27.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 884.63,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147275306",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525403,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 33.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1051.154,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147276021",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525403,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 33.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1051.154,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147276021",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525406,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 29.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1054.301,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273401",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525406,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 29.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1054.301,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273401",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525434,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 30.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1081.796,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271577",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797525434,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 30.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1081.796,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271577",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526013,
+      "damage": {
+        "ammo": "ID_RGO_Grenade",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "damage": 81.27,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 24.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1660.451,
+        "weapon": "ID_RGO_Grenade"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272887",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526013,
+      "damage": {
+        "ammo": "ID_RGO_Grenade",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "damage": 81.27,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 24.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1660.451,
+        "weapon": "ID_RGO_Grenade"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272887",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526104,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 23.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1751.035,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147275229",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526120,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "spine_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 8.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1766.761,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147275093",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526120,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 7.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1767.271,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147275093",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526120,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 7.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1767.271,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147275093",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526135,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "pelvis",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 8.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1782.145,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271122",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526135,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 8.5,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1782.287,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271122",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526135,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 8.5,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1782.287,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271122",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526144,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "upperarm_r",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.41,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 11.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1791.379,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271413",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526144,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.03,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 11.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1791.525,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271413",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526144,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.03,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 11.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1791.525,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147271413",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526166,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "neck_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 33.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1812.726,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272820",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526166,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "neck_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 33.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 1812.726,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272820",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526167,
+      "damage": {
+        "ammo": "ID_12x70_Buckshot",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_r",
+        "causer": "BP_Saiga-12K_C_2147275207",
+        "damage": 8.56,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 28.4,
+        "instigator": "BP_IRR_AI_BaseCharacter_IGC_C_2147275229",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+        "instigatorIsLocal": false,
+        "time": 1813.891,
+        "weapon": "ID_Saiga-12K"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_PlayerCharacter_C_2147275147",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 1797526503,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.62,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 23.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2149.673,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272970",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526506,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.05,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 16.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2153.198,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272970",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526506,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.05,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 16.2,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2153.198,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272970",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526510,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.62,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 23.6,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2156.748,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273092",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526510,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.62,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 23.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2157.477,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273092",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526510,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 57.62,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 23.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2157.477,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147273092",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526643,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 235.65,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 93.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2280.194,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269501",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526643,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 235.65,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 93.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2280.194,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269501",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526767,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "neck_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 249.16,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 67.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2404.727,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272379",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526767,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "neck_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 249.16,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 67.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2404.727,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272379",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526773,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_04",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.41,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 48.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2410.276,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272289",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526776,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 248.46,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 69.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2413.044,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269222",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526776,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 248.46,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 69.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2413.044,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269222",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526779,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 41.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2416.089,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272289",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526779,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.43,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 41.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2416.089,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272289",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526785,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "clavicle_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.4,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 50.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2422.379,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272452",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526786,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 50.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2423.196,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272452",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526786,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 50.0,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2423.196,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147272452",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526940,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.01,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 49.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2577.725,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269660",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797526940,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.01,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 49.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2577.725,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269660",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527060,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Thorax",
+        "bone": "spine_05",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 86.3,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 55.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2697.379,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269751",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527065,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "LeftLeg",
+        "bone": "thigh_l",
+        "causer": "BP_AK-12_C_2147269555",
+        "damage": 10.08,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 30.3,
+        "instigator": "BP_IRR_AI_BaseCharacter_IGC_C_2147269577",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+        "instigatorIsLocal": false,
+        "time": 2702.343,
+        "weapon": "ID_AK-12"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_PlayerCharacter_C_2147275147",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 1797527066,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 29.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2702.818,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269577",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527066,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 29.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2702.818,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269577",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527069,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "spine_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 50.5,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2706.13,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269751",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527069,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "spine_02",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.0,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 50.5,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2706.13,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269751",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527313,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 245.71,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 75.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2939.286,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267903",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527313,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 245.71,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 75.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 2939.286,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147267903",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527534,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 32.6,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 3159.856,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269914",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527534,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Head",
+        "bone": "Head",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 252.1,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 32.6,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 3159.856,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269914",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527536,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_r",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.02,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 25.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 3161.638,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269411",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527536,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.02,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 25.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 3162.014,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269411",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 1797527536,
+      "damage": {
+        "ammo": "ID_556x45_TRC",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_l",
+        "causer": "BP_Sig_Sauer_MCX_Virtus_C_2147275036",
+        "damage": 72.02,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 25.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147275147",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 3162.014,
+        "weapon": "ID_Sig_Sauer_MCX_Virtus"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_IGC_C_2147269411",
+      "targetClass": "BP_IRR_AI_BaseCharacter_IGC_C",
+      "targetIsLocal": false
+    }
+  ],
+  "mod": "BattleStats 0.3.0",
+  "reportShown": true,
+  "saved": true,
+  "savedBecause": "summary",
+  "shotCount": 120,
+  "shots": {
+    "BP_Sig_Sauer_MCX_Virtus_C_2147275036": 120
+  },
+  "startClock": 1797524261,
+  "startedAt": 1797524261,
+  "summary": {
+    "class": "W_IRR_RaidSummary_C",
+    "fields": {
+      "CompletedOperations": {
+        "class": "W_IRR_CurrencyText_C"
+      },
+      "CompletedTasks": {
+        "class": "W_IRR_CurrencyText_C"
+      },
+      "Eliminator": "",
+      "Kills": {
+        "class": "W_IRR_CurrencyText_C"
+      },
+      "LootValue": "$ 23,867",
+      "OperationSuccess": "Operation completed!",
+      "RaidTime": "01:02:01",
+      "Weapon": "",
+      "bone": ""
+    },
+    "items": {
+      "W_IRR_RaidSummaryItem": {
+        "Title": "Raid Time",
+        "Value": "01:02:01",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_1": {
+        "Title": "Loot Value",
+        "Value": "23,867",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_2": {
+        "Title": "Kills",
+        "Value": "34",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_3": {
+        "Title": "Completed Tasks",
+        "Value": "1",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_4": {
+        "Title": "Eliminator",
+        "Value": "0",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_5": {
+        "Title": "Weapon",
+        "Value": "0",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_6": {
+        "Title": "Lethal Hit",
+        "Value": "0",
+        "class": "W_IRR_RaidSummaryItem_C"
+      }
+    }
+  },
+  "fixtureNote": "Recorded with 0.3.0. Shots of AI weapons removed: up to 0.5.0 the shot counter also counted enemy shots."
+}

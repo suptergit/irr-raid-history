@@ -1,0 +1,439 @@
+{
+  "events": [
+    {
+      "clock": 170.421,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "LeftLeg",
+        "bone": "calf_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 25.21,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 33.9,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 63.332,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147364992",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 171.45,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "LeftLeg",
+        "bone": "thigh_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 25.21,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 33.1,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 64.313,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147364992",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 171.642,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "Thorax",
+        "bone": "upperarm_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 67.23,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 32.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 64.554,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147364992",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 171.644,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "Thorax",
+        "bone": "upperarm_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 67.23,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 32.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 64.554,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147364992",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 179.755,
+      "damage": {
+        "ammo": "ID_9x19_PSO",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_r",
+        "causer": "BP_MP5SD_C_2147366742",
+        "damage": 17.6,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 9.9,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 72.597,
+        "weapon": "ID_MP5SD"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 179.755,
+      "damage": {
+        "ammo": "ID_9x19_PSO",
+        "bodyPart": "Stomach",
+        "bone": "lowerarm_r",
+        "causer": "BP_MP5SD_C_2147366742",
+        "damage": 17.6,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 9.9,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 72.597,
+        "weapon": "ID_MP5SD"
+      },
+      "kind": "dealt-record",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 179.863,
+      "damage": {
+        "ammo": "ID_9x19_PSO",
+        "bodyPart": "LeftFoot",
+        "bone": "foot_l",
+        "causer": "BP_MP5SD_C_2147366742",
+        "damage": 4.8,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 9.2,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 72.795,
+        "weapon": "ID_MP5SD"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 179.864,
+      "damage": {
+        "ammo": "ID_9x19_PSO",
+        "bodyPart": "LeftFoot",
+        "bone": "foot_l",
+        "causer": "BP_MP5SD_C_2147366742",
+        "damage": 4.8,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 9.2,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 72.795,
+        "weapon": "ID_MP5SD"
+      },
+      "kind": "dealt-record",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 180.579,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 44.8,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 7.4,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 73.426,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 181.704,
+      "damage": {
+        "ammo": "ID_9x19_PSO",
+        "bodyPart": "LeftLeg",
+        "bone": "calf_l",
+        "causer": "BP_MP5SD_C_2147366742",
+        "damage": 10.8,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 12.2,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 74.567,
+        "weapon": "ID_MP5SD"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 181.704,
+      "damage": {
+        "ammo": "ID_9x19_PSO",
+        "bodyPart": "LeftLeg",
+        "bone": "calf_l",
+        "causer": "BP_MP5SD_C_2147366742",
+        "damage": 10.8,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 12.2,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 74.567,
+        "weapon": "ID_MP5SD"
+      },
+      "kind": "dealt-record",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 187.244,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "LeftLeg",
+        "bone": "thigh_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 25.2,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 5.7,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 80.097,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 187.439,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 44.8,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 4.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 80.364,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 187.441,
+      "damage": {
+        "ammo": "ID_545x39_PS",
+        "bodyPart": "LeftArm",
+        "bone": "hand_l",
+        "causer": "BP_AK-74M_C_2147370651",
+        "damage": 44.8,
+        "damageType": "Default__BP_BulletDamage_C",
+        "distance": 4.3,
+        "instigator": "BP_IRR_PlayerCharacter_C_2147370892",
+        "instigatorClass": "BP_IRR_PlayerCharacter_C",
+        "instigatorIsLocal": true,
+        "time": 80.364,
+        "weapon": "ID_AK-74M"
+      },
+      "kind": "death",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147366767",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 190.322,
+      "damage": {
+        "ammo": "ID_RGO_Grenade",
+        "bodyPart": "Thorax",
+        "bone": "spine_03",
+        "damage": 13.17,
+        "damageType": "Default__BP_BlastDamage_C",
+        "distance": 1.3,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366879",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 83.199,
+        "weapon": "ID_RGO_Grenade"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_AI_BaseCharacter_UICS_C_2147366879",
+      "targetClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+      "targetIsLocal": false
+    },
+    {
+      "clock": 190.328,
+      "damage": {
+        "ammo": "ID_RGO_Grenade",
+        "bodyPart": "Thorax",
+        "bone": "spine_03",
+        "damage": 48.15,
+        "damageType": "Default__BP_BlastDamage_C",
+        "distance": 9.8,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366879",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 83.199,
+        "weapon": "ID_RGO_Grenade"
+      },
+      "kind": "hit",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 190.329,
+      "damage": {
+        "ammo": "ID_RGO_Grenade",
+        "bodyPart": "Thorax",
+        "bone": "spine_03",
+        "damage": 48.15,
+        "damageType": "Default__BP_BlastDamage_C",
+        "distance": 9.8,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366879",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 83.199,
+        "weapon": "ID_RGO_Grenade"
+      },
+      "kind": "dealt-record",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    },
+    {
+      "clock": 190.33,
+      "damage": {
+        "ammo": "ID_RGO_Grenade",
+        "bodyPart": "Thorax",
+        "bone": "spine_03",
+        "damage": 48.15,
+        "damageType": "Default__BP_BlastDamage_C",
+        "distance": 9.8,
+        "instigator": "BP_IRR_AI_BaseCharacter_UICS_C_2147366879",
+        "instigatorClass": "BP_IRR_AI_BaseCharacter_UICS_C",
+        "instigatorIsLocal": false,
+        "time": 83.199,
+        "weapon": "ID_RGO_Grenade"
+      },
+      "kind": "death",
+      "target": "BP_IRR_PlayerCharacter_C_2147370892",
+      "targetClass": "BP_IRR_PlayerCharacter_C",
+      "targetIsLocal": true
+    }
+  ],
+  "mod": "BattleStatsProbe 0.1.0",
+  "saved": false,
+  "savedBecause": "summary",
+  "startedAt": 1797450073,
+  "summary": {
+    "class": "W_IRR_RaidSummary_C",
+    "fields": {
+      "CompletedOperations": {
+        "class": "W_IRR_CurrencyText_C"
+      },
+      "CompletedTasks": {
+        "class": "W_IRR_CurrencyText_C"
+      },
+      "Eliminator": "UICS Mercenary",
+      "Kills": {
+        "class": "W_IRR_CurrencyText_C"
+      },
+      "LootValue": "$ 0",
+      "OperationSuccess": "Operation completed!",
+      "RaidTime": "00:00:55",
+      "Weapon": "RGO Grenade",
+      "bone": "Thorax"
+    },
+    "items": {
+      "W_IRR_RaidSummaryItem": {
+        "Title": "Raid Time",
+        "Value": "00:00:55",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_1": {
+        "Title": "Loot Value",
+        "Value": "0",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_2": {
+        "Title": "Kills",
+        "Value": "2",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_3": {
+        "Title": "Completed Tasks",
+        "Value": "0",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_4": {
+        "Title": "Eliminator",
+        "Value": "UICS Mercenary",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_5": {
+        "Title": "Weapon",
+        "Value": "RGO Grenade",
+        "class": "W_IRR_RaidSummaryItem_C"
+      },
+      "W_IRR_RaidSummaryItem_6": {
+        "Title": "Lethal Hit",
+        "Value": "Thorax",
+        "class": "W_IRR_RaidSummaryItem_C"
+      }
+    }
+  }
+}
